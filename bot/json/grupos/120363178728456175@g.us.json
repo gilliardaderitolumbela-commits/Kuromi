@@ -1,0 +1,65 @@
+[
+  {
+    "name": "",
+    "antilink": false,
+    "joguinhos": true,
+    "adultos": false,
+    "autoResposta": false,
+    "isLcnSticker": false,
+    "ranking": [
+      {
+        "id": "558481625194@s.whatsapp.net",
+        "msg": 415
+      },
+      {
+        "id": "557191664935@s.whatsapp.net",
+        "msg": 139
+      },
+      {
+        "id": "120363178728456175@g.us",
+        "msg": 87
+      },
+      {
+        "id": "5511917503937@s.whatsapp.net",
+        "msg": 77,
+        "dispositivo": "Android"
+      },
+      {
+        "id": "557799181174@s.whatsapp.net",
+        "msg": 37
+      },
+      {
+        "id": "558488962477@s.whatsapp.net",
+        "msg": 13
+      },
+      {
+        "id": null,
+        "msg": 10
+      },
+      {
+        "id": "557183585366@s.whatsapp.net",
+        "msg": 9
+      },
+      {
+        "id": "557592413470@s.whatsapp.net",
+        "msg": 5
+      },
+      {
+        "id": "557191082201@s.whatsapp.net",
+        "msg": 4
+      },
+      {
+        "id": "557999812803@s.whatsapp.net",
+        "msg": 2
+      },
+      {
+        "id": "557399249184@s.whatsapp.net",
+        "msg": 1
+      },
+      {
+        "id": "555180884997@s.whatsapp.net",
+        "msg": 1
+      }
+    ]
+  }
+]

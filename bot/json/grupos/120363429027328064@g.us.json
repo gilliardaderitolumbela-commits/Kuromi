@@ -1,0 +1,27 @@
+[
+  {
+    "name": "",
+    "antilink": false,
+    "joguinhos": false,
+    "adultos": false,
+    "autoResposta": false,
+    "isLcnSticker": false,
+    "isKuromiEscuta": false,
+    "ranking": [
+      {
+        "id": "558481625194@s.whatsapp.net",
+        "msg": 93,
+        "dispositivo": "Android"
+      },
+      {
+        "id": "120363429027328064@g.us",
+        "msg": 87
+      },
+      {
+        "id": "120363429027328064@g.us",
+        "msg": 1,
+        "dispositivo": "Android"
+      }
+    ]
+  }
+]

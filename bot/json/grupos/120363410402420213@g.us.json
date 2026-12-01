@@ -1,0 +1,42 @@
+[
+  {
+    "name": "",
+    "antilink": false,
+    "joguinhos": false,
+    "adultos": false,
+    "autoResposta": false,
+    "isLcnSticker": false,
+    "isKuromiEscuta": false,
+    "ausentes": [],
+    "ranking": [
+      {
+        "id": "258879907609@s.whatsapp.net",
+        "msg": 8
+      },
+      {
+        "id": "258879301850@s.whatsapp.net",
+        "msg": 5
+      },
+      {
+        "id": "258868315989@s.whatsapp.net",
+        "msg": 1
+      },
+      {
+        "id": "258871356254@s.whatsapp.net",
+        "msg": 1
+      },
+      {
+        "id": "258862654397@s.whatsapp.net",
+        "msg": 2
+      },
+      {
+        "id": "258876237298@s.whatsapp.net",
+        "msg": 1
+      },
+      {
+        "id": "258867494938@s.whatsapp.net",
+        "msg": 2
+      }
+    ]
+  }
+]

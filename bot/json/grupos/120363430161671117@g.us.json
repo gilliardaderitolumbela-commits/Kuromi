@@ -1,0 +1,30 @@
+[
+  {
+    "name": "",
+    "antilink": false,
+    "joguinhos": false,
+    "adultos": false,
+    "autoResposta": false,
+    "isLcnSticker": false,
+    "isKuromiEscuta": false,
+    "ausentes": [],
+    "ranking": [
+      {
+        "id": "120363430161671117@g.us",
+        "msg": 3
+      },
+      {
+        "id": "558288111942@s.whatsapp.net",
+        "msg": 59
+      },
+      {
+        "id": "258870240088@s.whatsapp.net",
+        "msg": 20
+      },
+      {
+        "id": "5586920028723@s.whatsapp.net",
+        "msg": 10
+      }
+    ]
+  }
+]
